@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: '/api'
+  baseURL: 'https://resume-2-fitbit-backend.onrender.com/api'
 });
 
 // Add auth token to requests
